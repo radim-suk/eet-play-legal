@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ochrana osobních údajů — EET Soňa</title>
+  <meta name="description" content="Zásady ochrany osobních údajů aplikace EET Soňa (pokladna evidence tržeb)." />
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: #f7f1f9;
+      color: #24182c;
+      line-height: 1.55;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 .5rem; }
+    h2 { font-size: 1.15rem; margin: 1.75rem 0 .5rem; }
+    p, li { font-size: 1rem; }
+    .muted { color: #6e6278; }
+    a { color: #7a3488; }
+  </style>
+</head>
+<body>
+<main>
+  <p class="muted">Aplikace EET Soňa</p>
+  <h1>Ochrana osobních údajů</h1>
+  <p>Informace o zpracování osobních údajů v mobilní pokladně EET Soňa podle čl. 13 nařízení (EU) 2016/679 (GDPR).</p>
+  <p class="muted">Účinnost: 17. 8. 2026</p>
+
+  <h2>1. Správce</h2>
+  <p>
+    <strong>Soňa Málková</strong><br />
+    IČO: 65658973<br />
+    Provozovna: Petrovice 118, 403 37 Petrovice u Ústí nad Labem<br />
+    E-mail: <a href="mailto:info@sona-m.eu">info@sona-m.eu</a>
+  </p>
+  <p>Tyto zásady se vztahují na aplikaci <strong>EET Soňa</strong> (balíček <code>eu.sonam.eet.android</code>), nikoli na web <a href="https://www.sona-m.eu/">sona-m.eu</a>.</p>
+
+  <h2>2. Jaké údaje aplikace zpracovává</h2>
+  <p>Pokladna je určená provozovateli, ne zákazníkům jako uživatelům obchodu. Údaje se ukládají <strong>na zařízení</strong> (šifrované úložiště aplikace):</p>
+  <ul>
+    <li>pokladní certifikát EET (<code>.p12</code>) a heslo k němu, evidenční identifikační kód (EIČ),</li>
+    <li>nastavení provozovny: IBAN, BIC, jméno příjemce, identifikátor pokladny a jednotky, provozní kurz, mezní doba odezvy,</li>
+    <li>tržby a účtenky (částky, položky, způsob platby, pořadové číslo, stav odeslání na EET).</li>
+  </ul>
+  <p>Aplikace <strong>nevytváří uživatelské účty</strong>, nepoužívá analytiku ani reklamu a neukládá telefonní čísla ani e-maily zákazníků. Odeslání účtenky probíhá systémovým sdílením (SMS, e-mail, …) podle volby provozovatele.</p>
+
+  <h2>3. Účel a právní základ</h2>
+  <ul>
+    <li>evidence tržeb a související povinnosti — právní povinnost (čl. 6 odst. 1 písm. c) GDPR),</li>
+    <li>vystavení účtenky a provoz pokladny — oprávněný zájem / plnění smlouvy s zákazníkem salonních služeb (čl. 6 odst. 1 písm. f) a b)).</li>
+  </ul>
+
+  <h2>4. Příjemci</h2>
+  <ul>
+    <li><strong>Finanční správa ČR</strong> — odeslání evidované tržby protokolem EET (SOAP) na oficiální prostředí playground nebo produkce,</li>
+    <li><strong>Google</strong> — distribuce aplikace přes Google Play; Google zpracovává údaje podle svých podmínek jako provozovatel obchodu,</li>
+    <li>orgány veřejné moci, pokud to vyžaduje zákon.</li>
+  </ul>
+  <p>Platba kartou probíhá v samostatné aplikaci REVO SoftPOS. QR platba jen vygeneruje platební text (EPC / SPD); banka zákazníka není příjemcem údajů od této aplikace.</p>
+
+  <h2>5. Doba uchování</h2>
+  <p>Údaje zůstávají v aplikaci, dokud provozovatel aplikaci neodinstaluje nebo zařízení nevymaže. Zákonné archivační povinnosti k daňovým dokladům provozovatel plní mimo tuto aplikaci (účetnictví). Mazání historie tržeb v aplikaci zatím není.</p>
+
+  <h2>6. Zabezpečení</h2>
+  <p>Certifikát a nastavení jsou na zařízení v šifrovaném úložišti. Spojení na EET je HTTPS. Zálohování zařízení (Android backup) je u aplikace vypnuté.</p>
+
+  <h2>7. Práva</h2>
+  <p>Subjekt údajů může požadovat přístup, opravu, výmaz, omezení zpracování a podat stížnost u Úřadu pro ochranu osobních údajů. Provozovatel je zároveň správcem i uživatelem pokladny; údaje zákazníka na účtence zpracovává v rozsahu jména služeb a částky, nikoli jako uživatelské konto v aplikaci.</p>
+
+  <h2>8. Kontakt</h2>
+  <p><a href="mailto:info@sona-m.eu">info@sona-m.eu</a></p>
+</main>
+</body>
+</html>
