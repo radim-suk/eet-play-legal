@@ -4,6 +4,4 @@ Veřejné zásady ochrany osobních údajů aplikace **EET Soňa** pro Google Pl
 
 Stránka: https://radim-suk.github.io/eet-play-legal/
 
-Poslední debug APK (sideload): https://radim-suk.github.io/eet-play-legal/apk.html
-
-Zdrojový kód pokladny je v soukromém repu `radim-suk/eet`.
+Debug APK se na tento web nenahrává. Zdrojový kód pokladny je v soukromém repu `radim-suk/eet`.
