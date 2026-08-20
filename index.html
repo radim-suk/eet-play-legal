@@ -31,7 +31,7 @@
   <p class="muted">Aplikace EET Soňa</p>
   <h1>Ochrana osobních údajů</h1>
   <p>Informace o zpracování osobních údajů v mobilní pokladně EET Soňa podle čl. 13 nařízení (EU) 2016/679 (GDPR).</p>
-  <p class="muted">Účinnost: 17. 8. 2026</p>
+  <p class="muted">Účinnost: 20. 8. 2026</p>
 
   <h2>1. Správce</h2>
   <p>
@@ -43,33 +43,35 @@
   <p>Tyto zásady se vztahují na aplikaci <strong>EET Soňa</strong> (balíček <code>eu.sonam.eet.android</code>), nikoli na web <a href="https://www.sona-m.eu/">sona-m.eu</a>.</p>
 
   <h2>2. Jaké údaje aplikace zpracovává</h2>
-  <p>Pokladna je určená provozovateli, ne zákazníkům jako uživatelům obchodu. Údaje se ukládají <strong>na zařízení</strong> (šifrované úložiště aplikace):</p>
+  <p>Pokladna je určená provozovateli, ne zákazníkům jako uživatelům obchodu. Údaje se ukládají:</p>
   <ul>
-    <li>pokladní certifikát EET (<code>.p12</code>) a heslo k němu, evidenční identifikační kód (EIČ),</li>
+    <li><strong>na zařízení</strong> — v privátním úložišti aplikace; pokladní certifikát (<code>.p12</code>) a heslo k němu jsou šifrované klíčem v Android Keystore (AES-GCM),</li>
     <li>nastavení provozovny: IBAN, BIC, jméno příjemce, identifikátor pokladny a jednotky, provozní kurz, mezní doba odezvy,</li>
-    <li>tržby a účtenky (částky, položky, způsob platby, pořadové číslo, stav odeslání na EET).</li>
+    <li>tržby a účtenky (částky, položky, způsob platby, pořadové číslo, stav odeslání na EET),</li>
+    <li><strong>na Google Disku</strong> — každá tržba jako XML doklad ve složce vybrané provozovatelem (záloha a podklad daňové evidence).</li>
   </ul>
   <p>Aplikace <strong>nevytváří uživatelské účty</strong>, nepoužívá analytiku ani reklamu a neukládá telefonní čísla ani e-maily zákazníků. Odeslání účtenky probíhá systémovým sdílením (SMS, e-mail, …) podle volby provozovatele.</p>
 
   <h2>3. Účel a právní základ</h2>
   <ul>
     <li>evidence tržeb a související povinnosti — právní povinnost (čl. 6 odst. 1 písm. c) GDPR),</li>
-    <li>vystavení účtenky a provoz pokladny — oprávněný zájem / plnění smlouvy s zákazníkem salonních služeb (čl. 6 odst. 1 písm. f) a b)).</li>
+    <li>vystavení účtenky a provoz pokladny — oprávněný zájem / plnění smlouvy s zákazníkem salonních služeb (čl. 6 odst. 1 písm. f) a b)),</li>
+    <li>záloha dokladů na Google Disk — oprávněný zájem na dostupnosti evidence a účetnictví (čl. 6 odst. 1 písm. f)).</li>
   </ul>
 
   <h2>4. Příjemci</h2>
   <ul>
     <li><strong>Finanční správa ČR</strong> — odeslání evidované tržby protokolem EET (SOAP) na oficiální prostředí playground nebo produkce,</li>
-    <li><strong>Google</strong> — distribuce aplikace přes Google Play; Google zpracovává údaje podle svých podmínek jako provozovatel obchodu,</li>
+    <li><strong>Google</strong> — (a) distribuce aplikace přes Google Play; (b) úložiště XML dokladů na Google Disku ve složce, kterou provozovatel vybere a která může být vlastněná jiným Google účtem a sdílená s účtem v telefonu,</li>
     <li>orgány veřejné moci, pokud to vyžaduje zákon.</li>
   </ul>
   <p>Platba kartou probíhá v samostatné aplikaci REVO SoftPOS. QR platba jen vygeneruje platební text (EPC / SPD); banka zákazníka není příjemcem údajů od této aplikace.</p>
 
   <h2>5. Doba uchování</h2>
-  <p>Údaje zůstávají v aplikaci, dokud provozovatel aplikaci neodinstaluje nebo zařízení nevymaže. Zákonné archivační povinnosti k daňovým dokladům provozovatel plní mimo tuto aplikaci (účetnictví). Mazání historie tržeb v aplikaci zatím není.</p>
+  <p>Údaje v aplikaci zůstávají, dokud provozovatel aplikaci neodinstaluje nebo zařízení nevymaže. Mazání historie tržeb v aplikaci zatím není. XML doklady na Google Disku provozovatel uchovává podle zákonných lhůt daňové evidence (mimo dobu instalace aplikace). Smazání dat aplikace nemaže soubory na Disku.</p>
 
   <h2>6. Zabezpečení</h2>
-  <p>Certifikát a nastavení jsou na zařízení v šifrovaném úložišti. Spojení na EET je HTTPS. Zálohování zařízení (Android backup) je u aplikace vypnuté.</p>
+  <p>Pokladní certifikát a heslo k němu jsou na zařízení šifrované klíčem uloženým v Android Keystore. Ostatní nastavení a databáze tržeb jsou v privátním úložišti aplikace (nedostupné jiným aplikacím). Spojení na EET je HTTPS. Zálohování zařízení (Android backup) je u aplikace vypnuté. Přístup ke složce na Google Disku řídí provozovatel oprávněními Google účtů.</p>
 
   <h2>7. Práva</h2>
   <p>Subjekt údajů může požadovat přístup, opravu, výmaz, omezení zpracování a podat stížnost u Úřadu pro ochranu osobních údajů. Provozovatel je zároveň správcem i uživatelem pokladny; údaje zákazníka na účtence zpracovává v rozsahu jména služeb a částky, nikoli jako uživatelské konto v aplikaci.</p>
