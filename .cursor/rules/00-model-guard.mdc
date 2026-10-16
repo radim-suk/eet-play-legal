@@ -10,6 +10,8 @@ První řádek odpovědi:
 
 STOP, když je model dražší než řádek, nebo levnější u řádku se zábranou. Napiš přepnutí a dál nepokračuj.
 
+STOP hned, když běžíš jako GPT-5.6 Sol, Luna, Opus 5.5, GLM nebo Kimi. Soubory neupravuj. Vyzvi k přepnutí na Grok 4.7 nebo Sonnet 4.6.
+
 | Úloha / Skill | Model | Effort | Kritická zábrana |
 |---|---|---|---|
 | Zásady soukromí v souladu s aplikací | Sonnet 4.6 | Medium | Neslibuj chování, které pokladna nemá |
