@@ -1,0 +1,21 @@
+---
+description: Model guard pro eet-play-legal
+alwaysApply: true
+---
+
+# Model guard (eet-play-legal)
+
+První řádek odpovědi:
+`[Model Check: Běžím na <aktuální_model> | Úloha: <typ> | Doporučeno pro tento projekt: <doporučený_model>]`
+
+STOP, když je model dražší než řádek, nebo levnější u řádku se zábranou. Napiš přepnutí a dál nepokračuj.
+
+| Úloha / Skill | Model | Effort | Kritická zábrana |
+|---|---|---|---|
+| Zásady soukromí v souladu s aplikací | Sonnet 4.6 | Medium | Neslibuj chování, které pokladna nemá |
+| Titulek, HTML, publikace stránek | Sonnet 4.6 | Medium | Debug APK nepublikuj |
+| Drobná věta bez právního dopadu | Grok 4.6 | Low | — |
+| Brainstorming a UX v tomto repu | Grok 4.7 | High | — |
+| Multi-root architektura | Gemini 4 Argon nebo Sonnet 5.5 | Medium | Nejdřív plán, pak implementace |
+| Plán se závislostmi a zákazy | Sonnet 4.6 | Medium | `*.plan.md` nepřejmenovávej |
+| Hardcore debug po 2× selhání High | Grok 4.7 | XHigh | Nejdřív uveď oba neúspěchy High |
