@@ -1,0 +1,26 @@
+# Závislosti a prostředí
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Databáze, logy a tajemství
+*.db
+*.sqlite
+*.log
+logs/
+.env
+.env.*
+
+# Binárky a těžká data
+*.apk
+*.aab
+*.zip
+*.tar.gz
+*.7z
+*.pdf
+*.png
+*.jpg
+*.jpeg
